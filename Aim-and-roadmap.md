@@ -8,6 +8,11 @@ Therefore, this project aims to get as close to feature parity to these applicat
 
 # Roadmap
 
+```
+Due to me not realising that I can't drive a motorcycle in winter, the Roadmap was not viable.
+Now that it's spring, development will continue.
+```
+
 With the end of October 2021, the goal is to find a list of open source routing servers to use as a back-end for OpenRoad.
 For example, the OSRM server appears as a good choice, which can be found here: [https://github.com/Project-OSRM/osrm-backend](https://github.com/Project-OSRM/osrm-backend).
 Mid-November, all routing done by OpenRoad should be done using a self-hosted, forked version of the chosen back-end server.
